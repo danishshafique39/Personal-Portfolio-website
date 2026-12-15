@@ -35,7 +35,7 @@ const structuredData = {
       provider: { "@id": personId }, areaServed: ["United Kingdom", "United States", "United Arab Emirates", "Saudi Arabia", "Pakistan"],
       serviceType: ["Custom web application development", "Next.js development", "Stripe integration", "AI chatbot development", "n8n workflow automation", "Website rebuilds"],
     },
-    { "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL, name: PERSON.name, publisher: { "@id": personId }, inLanguage: "en" },
+    { "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL, name: PERSON.name, publisher: { "@id": personId }, inLanguage: "en-GB" },
     { "@type": "FAQPage", mainEntity: faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
   ],
 }
