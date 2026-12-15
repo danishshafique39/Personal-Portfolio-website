@@ -10,5 +10,7 @@ export const PERSON = {
   country: "PK",
   linkedin: "https://www.linkedin.com/in/muhammad-danish-shafique",
   github: "https://github.com/danishshafique39",
-  fiverr: "https://www.fiverr.com/s/38q3wjL",
+  fiverr: "https://www.fiverr.com/danishshafiq292",
+  photo: "/muhammad-danish-shafique.jpg",
+  alternateNames: ["Danish Shafique", "Muhammad Danish", "Danish Shafiq"],
 } as const

@@ -10,8 +10,8 @@ import './globals.css'
 const _geist = Geist({ subsets: ['latin'] })
 const _geistMono = Geist_Mono({ subsets: ['latin'] })
 
-const title = 'Muhammad Danish Shafique | Freelance Next.js & AI Automation Developer'
-const description = 'Freelance full-stack developer in Islamabad building web apps, Stripe platforms, AI chatbots and workflow automations for UK and international businesses. 20+ projects, 5.0 on Fiverr.'
+const title = 'Muhammad Danish Shafique | Freelance Full-Stack & Next.js Developer'
+const description = 'Muhammad Danish Shafique (Danish Shafique) is a freelance full-stack developer in Islamabad building web apps, Stripe platforms, AI chatbots and workflow automations for UK and international businesses. 20+ projects, 5.0 on Fiverr.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -27,7 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image', title, description },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large' } },
-  // verification: { google: 'ADD_GOOGLE_SEARCH_CONSOLE_VERIFICATION' },
+  verification: { google: '-czzfXZw-UXhaCM9C6EGg8wl0dIoPFoSjv8P5knilIU' },
+  applicationName: PERSON.name,
+  keywords: ['Muhammad Danish Shafique', 'Danish Shafique', 'Muhammad Danish', 'freelance full-stack developer', 'freelance Next.js developer', 'AI chatbot developer', 'Stripe integration developer', 'web app developer Pakistan'],
 }
 
 export const viewport: Viewport = { themeColor: '#0f1a2b' }
