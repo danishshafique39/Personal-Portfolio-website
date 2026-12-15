@@ -22,8 +22,8 @@ export default function About() {
           <RevealItem className="w-full md:w-1/2 space-y-6 md:space-y-8">
             <div className="space-y-3"><h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent">About</h2><div className="h-1 w-20 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full" /></div>
             <div className="space-y-4 text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-              <p>I&apos;m Danish, a freelance developer based in Islamabad. Most of my work is for small businesses in the UK. It usually starts with a website that&apos;s out of date, a process someone is still doing by hand, or an idea for a platform that needs to be built properly.</p>
-              <p>Day to day I work in Next.js, React, Node.js, PostgreSQL and Prisma, with Stripe when payments are involved. I also set up AI chatbots and workflow automations for enquiries and paperwork, which is where small teams lose hours every week.</p>
+              <p>I&apos;m Danish, a freelance developer based in Islamabad. I work with businesses worldwide, including the UK, US, Australia and the Gulf. It usually starts with a website that&apos;s out of date, a process someone is still doing by hand, or an idea for a platform that needs to be built properly.</p>
+              <p>Day to day I work in Next.js, React, Node.js, PostgreSQL and Prisma, with Stripe when payments are involved. I also set up AI chatbots and workflow automations for enquiries and paperwork, which is where a lot of teams lose hours every week.</p>
               <p>I agree a fixed price before starting, show progress every week, and stay on for support after launch. I graduated in Computer Science from CUST with a CGPA of 3.72.</p>
             </div>
             <div className="grid grid-cols-3 gap-4 pt-2">

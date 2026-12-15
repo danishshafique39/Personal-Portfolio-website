@@ -8,7 +8,7 @@ import { servicesList } from "@/lib/services"
 import { PERSON, SITE_URL } from "@/lib/site"
 
 const title = "About Muhammad Danish Shafique (Danish Shafique)"
-const description = "Muhammad Danish Shafique, also known as Danish Shafique, is a freelance full-stack developer in Islamabad, Pakistan, building web apps and AI chatbots for UK and international clients."
+const description = "Muhammad Danish Shafique, also known as Danish Shafique, is a freelance full-stack developer in Islamabad, Pakistan, building web apps and AI chatbots for businesses worldwide, including the UK, US, Australia and the Gulf."
 
 export const metadata: Metadata = {
   title,
@@ -22,7 +22,7 @@ const facts = [
   ["Full name", "Muhammad Danish Shafique"],
   ["Also known as", "Danish Shafique, Muhammad Danish"],
   ["Work", "Freelance full-stack developer since April 2023"],
-  ["Based in", "Islamabad, Pakistan. Works remotely with clients in the UK, the Gulf and Pakistan"],
+  ["Based in", "Islamabad, Pakistan. Works remotely with businesses worldwide, including the UK, US, Australia and the Gulf"],
   ["Main stack", "Next.js, React, Node.js, TypeScript, PostgreSQL, Prisma, Stripe"],
   ["Track record", "20+ projects delivered, 5.0 rating on Fiverr"],
   ["Education", "BS Computer Science, Capital University of Science & Technology (CUST), CGPA 3.72, Dean's Honor Roll"],
@@ -69,14 +69,14 @@ export default function AboutPage() {
             <p className="mb-3 text-sm font-semibold text-emerald-700 dark:text-emerald-400">About</p>
             <h1 className="text-balance text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-5xl">Muhammad Danish Shafique</h1>
             <p className="mt-5 text-lg leading-relaxed text-slate-700 dark:text-slate-300">
-              I&apos;m Muhammad Danish Shafique, and I usually go by Danish. I&apos;m a freelance full-stack developer in Islamabad, and I build web apps, AI chatbots and business websites, mostly for companies in the UK.
+              I&apos;m Muhammad Danish Shafique, and I usually go by Danish. I&apos;m a freelance full-stack developer in Islamabad, and I build web apps, AI chatbots and websites for businesses worldwide, including the UK, US, Australia and the Gulf.
             </p>
           </div>
         </header>
 
         <section className="py-10 space-y-4 leading-relaxed text-slate-700 dark:text-slate-300">
           <h2 className="text-2xl font-bold text-slate-950 dark:text-white">What I do</h2>
-          <p>I started freelancing in April 2023 while studying computer science at CUST. Since then I&apos;ve delivered more than 20 projects, from small business sites to a full creator affiliate platform with Stripe payments.</p>
+          <p>I started freelancing in April 2023 while studying computer science at CUST. Since then I&apos;ve delivered more than 20 projects, from business websites to a full creator affiliate platform with Stripe payments.</p>
           <p>Most of my work is in Next.js, React, Node.js and TypeScript, with PostgreSQL and Prisma for data. I handle a project from the first call to launch, and I keep working with several clients after their site goes live.</p>
           <p>I work in my clients&apos; business hours, so UK clients get replies during their day, not mine.</p>
         </section>

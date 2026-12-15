@@ -14,8 +14,8 @@ export const servicesList: Service[] = [
   {
     slug: "nextjs-developer",
     name: "Next.js development",
-    title: "Freelance Next.js Developer for UK and International Clients",
-    description: "Hire Danish Shafique, a freelance Next.js and React developer. Fast, search-friendly websites and web apps for UK and international businesses.",
+    title: "Freelance Next.js Developer for Clients Worldwide",
+    description: "Hire Danish Shafique, a freelance Next.js and React developer. Fast, search-friendly websites and web apps for businesses worldwide, including the UK, US, Australia and the Gulf.",
     h1: "Freelance Next.js developer",
     intro: [
       "Most of what I build runs on Next.js. It gives you pages that load quickly, show up properly in Google, and can grow into a full app later without starting again.",
@@ -107,7 +107,7 @@ export const servicesList: Service[] = [
     slug: "business-website-development",
     name: "Business websites and rebuilds",
     title: "Business Website Development and Rebuilds",
-    description: "New business websites and rebuilds of old ones by Danish Shafique. Fast, mobile friendly and built to bring in enquiries, for UK and international firms.",
+    description: "New business websites and rebuilds of old ones by Danish Shafique. Fast, mobile friendly and built to bring in enquiries, for businesses worldwide, including the UK, US, Australia and the Gulf.",
     h1: "Business websites and rebuilds",
     intro: [
       "If your website looks dated, loads slowly or brings in no enquiries, I rebuild it so it does the job a website is meant to do: tell people what you offer and make it easy to contact you.",
@@ -131,7 +131,7 @@ export const servicesList: Service[] = [
     name: "Workflow automation",
     title: "Business Workflow Automation Developer",
     description: "Workflow automation by Danish Shafique: enquiries, documents and admin tasks moved between your tools automatically, so your team stops copying data by hand.",
-    h1: "Workflow automation for small businesses",
+    h1: "Workflow automation for growing businesses",
     intro: [
       "If someone on your team spends hours copying details from emails into a spreadsheet, or chasing the same documents every week, that work can usually be automated.",
       "I connect the tools you already use so data moves on its own, with AI added where it actually helps, such as reading documents or sorting enquiries.",

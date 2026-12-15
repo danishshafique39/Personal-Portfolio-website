@@ -23,7 +23,7 @@ const structuredData = {
     personSchema,
     {
       "@type": "ProfessionalService", "@id": `${SITE_URL}/#service`, name: "Danish Shafique, Web and AI Development",
-      provider: { "@id": personId }, areaServed: ["United Kingdom", "United States", "United Arab Emirates", "Saudi Arabia", "Pakistan"],
+      provider: { "@id": personId }, areaServed: ["Worldwide", "United Kingdom", "United States", "Australia", "United Arab Emirates", "Saudi Arabia", "Qatar"],
       serviceType: servicesList.map((service) => service.name),
       url: SITE_URL, image: `${SITE_URL}${PERSON.photo}`,
       hasOfferCatalog: { "@type": "OfferCatalog", name: "Services", itemListElement: servicesList.map((service) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: service.name, url: `${SITE_URL}/services/${service.slug}` } })) },
