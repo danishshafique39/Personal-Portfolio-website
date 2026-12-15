@@ -15,7 +15,7 @@ export default function About() {
           <RevealItem className="w-full md:w-1/2 flex justify-center">
             <div className="relative group max-w-xs sm:max-w-sm w-full aspect-[4/5] rounded-2xl overflow-hidden border border-slate-200/50 dark:border-slate-800/50 bg-white/40 dark:bg-slate-900/40 p-3 backdrop-blur-md shadow-xl">
               <div className="relative w-full h-full rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-950">
-                <Image src="/danish-photo.jpeg" alt="Muhammad Danish Shafique" fill sizes="(max-width: 768px) 90vw, 40vw" className="object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                <Image src="/danish-photo.jpeg" alt="Muhammad Danish Shafique, freelance full-stack developer in Islamabad" fill sizes="(max-width: 768px) 90vw, 40vw" className="object-cover object-top transition-transform duration-700 group-hover:scale-105" />
               </div>
             </div>
           </RevealItem>

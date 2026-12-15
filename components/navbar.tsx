@@ -62,6 +62,10 @@ export default function Navbar() {
     e.preventDefault()
     setIsOpen(false)
     const el = document.getElementById(id)
+    if (!el) {
+      window.location.href = `/#${id}`
+      return
+    }
     if (el) {
       const offset = 80
       const bodyRect = document.body.getBoundingClientRect().top
@@ -96,7 +100,7 @@ export default function Navbar() {
       >
         <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
           <Link 
-            href="#hero" 
+            href="/" 
             onClick={(e) => handleNavClick(e, "hero")}
             className="flex items-center gap-2 font-bold text-lg md:text-xl text-slate-900 dark:text-white group"
           >
@@ -113,7 +117,7 @@ export default function Navbar() {
             {navItems.map((item) => (
               <a
                 key={item.id}
-                href={`#${item.id}`}
+                href={`/#${item.id}`}
                 onClick={(e) => handleNavClick(e, item.id)}
                 className={`relative px-4 py-2 text-sm font-medium transition-colors hover:text-emerald-500 ${
                   activeSection === item.id 
@@ -173,7 +177,7 @@ export default function Navbar() {
                 {navItems.map((item) => (
                   <a
                     key={item.id}
-                    href={`#${item.id}`}
+                    href={`/#${item.id}`}
                     onClick={(e) => handleNavClick(e, item.id)}
                     className={`px-4 py-3 rounded-lg text-sm font-medium transition-colors ${
                       activeSection === item.id

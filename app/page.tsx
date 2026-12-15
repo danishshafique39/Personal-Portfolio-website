@@ -14,28 +14,21 @@ import ParticlesBackground from "@/components/particles"
 import JsonLd from "@/components/json-ld"
 import { faqs } from "@/lib/faqs"
 import { PERSON, SITE_URL } from "@/lib/site"
-
-const personId = `${SITE_URL}/#person`
+import { personId, personSchema } from "@/lib/person-schema"
+import { servicesList } from "@/lib/services"
 
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Person", "@id": personId, name: PERSON.name, alternateName: "Danish Shafique", url: SITE_URL,
-      image: `${SITE_URL}/danish-photo.jpeg`, jobTitle: PERSON.jobTitle,
-      description: "Freelance full-stack developer building web apps, Stripe platforms, AI chatbots and workflow automations for UK and international businesses.",
-      email: `mailto:${PERSON.email}`,
-      address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
-      alumniOf: { "@type": "CollegeOrUniversity", name: "Capital University of Science & Technology" },
-      knowsAbout: ["Next.js", "React", "Node.js", "TypeScript", "PostgreSQL", "Prisma", "Stripe", "AI chatbots", "AI agents", "Workflow automation", "React Native"],
-      knowsLanguage: ["English", "Urdu", "Punjabi"], sameAs: [PERSON.linkedin, PERSON.github, PERSON.fiverr],
-    },
+    personSchema,
     {
       "@type": "ProfessionalService", "@id": `${SITE_URL}/#service`, name: "Danish Shafique, Web and AI Development",
       provider: { "@id": personId }, areaServed: ["United Kingdom", "United States", "United Arab Emirates", "Saudi Arabia", "Pakistan"],
-      serviceType: ["Custom web application development", "Next.js development", "Stripe integration", "AI chatbot development", "Workflow automation", "Website rebuilds"],
+      serviceType: servicesList.map((service) => service.name),
+      url: SITE_URL, image: `${SITE_URL}${PERSON.photo}`,
+      hasOfferCatalog: { "@type": "OfferCatalog", name: "Services", itemListElement: servicesList.map((service) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: service.name, url: `${SITE_URL}/services/${service.slug}` } })) },
     },
-    { "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL, name: PERSON.name, publisher: { "@id": personId }, inLanguage: "en-GB" },
+    { "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL, name: PERSON.name, alternateName: ["Danish Shafique", "Danish Shafique Portfolio"], publisher: { "@id": personId }, inLanguage: "en-GB" },
     { "@type": "FAQPage", mainEntity: faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
   ],
 }
