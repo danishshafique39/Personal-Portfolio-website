@@ -3,7 +3,7 @@ import { Reveal, RevealItem } from "@/components/reveal"
 
 const services = [
   { title: "Web apps and platforms", description: "Marketplaces, dashboards, job boards and booking systems in Next.js and Node.js, with Stripe when you take payments.", icon: Code2 },
-  { title: "AI chatbots and automation", description: "Chatbots that answer enquiries, and n8n workflows that sort documents and move data between your tools.", icon: Bot },
+  { title: "AI chatbots and automation", description: "Chatbots that answer enquiries, and workflow automations that organise documents and move data between your tools.", icon: Bot },
   { title: "Website rebuilds", description: "Old site, no leads? I rebuild it so it loads fast, ranks, and makes it easy for people to contact you.", icon: RefreshCw },
 ]
 

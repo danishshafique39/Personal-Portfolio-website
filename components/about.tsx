@@ -23,7 +23,7 @@ export default function About() {
             <div className="space-y-3"><h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent">About</h2><div className="h-1 w-20 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full" /></div>
             <div className="space-y-4 text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
               <p>I&apos;m Danish, a freelance developer based in Islamabad. Most of my work is for small businesses in the UK. It usually starts with a website that&apos;s out of date, a process someone is still doing by hand, or an idea for a platform that needs to be built properly.</p>
-              <p>Day to day I work in Next.js, React, Node.js, PostgreSQL and Prisma, with Stripe when payments are involved. I also set up AI chatbots and n8n automations for enquiries and paperwork, which is where small teams lose hours every week.</p>
+              <p>Day to day I work in Next.js, React, Node.js, PostgreSQL and Prisma, with Stripe when payments are involved. I also set up AI chatbots and workflow automations for enquiries and paperwork, which is where small teams lose hours every week.</p>
               <p>I agree a fixed price before starting, show progress every week, and stay on for support after launch. I graduated in Computer Science from CUST with a CGPA of 3.72.</p>
             </div>
             <div className="grid grid-cols-3 gap-4 pt-2">
@@ -31,7 +31,7 @@ export default function About() {
               <div className="p-3.5 rounded-xl border border-slate-200/50 dark:border-slate-800/40 bg-white/40 dark:bg-slate-900/20"><Award className="h-5 w-5 text-teal-500 mb-2" /><div className="text-lg font-bold text-slate-900 dark:text-white">5.0</div><div className="text-[11px] text-slate-500">On Fiverr</div></div>
               <div className="p-3.5 rounded-xl border border-slate-200/50 dark:border-slate-800/40 bg-white/40 dark:bg-slate-900/20"><BookOpen className="h-5 w-5 text-cyan-500 mb-2" /><div className="text-lg font-bold text-slate-900 dark:text-white">Since 2023</div><div className="text-[11px] text-slate-500">Freelance work</div></div>
             </div>
-            <div className="pt-4"><MagneticButton><Button asChild className="relative overflow-hidden group bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-semibold w-full sm:w-auto h-11 px-6"><Link href="https://drive.google.com/file/d/1muPFqy-ccmUc1Wj_vZNTEmR_i6PanpF8/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Resume</Link></Button></MagneticButton></div>
+            <div className="pt-4"><MagneticButton><Button asChild className="relative overflow-hidden group bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-semibold w-full sm:w-auto h-11 px-6"><Link href="/muhammad-danish-shafique-resume.pdf" target="_blank" rel="noopener noreferrer">Download Resume</Link></Button></MagneticButton></div>
           </RevealItem>
         </Reveal>
       </div>

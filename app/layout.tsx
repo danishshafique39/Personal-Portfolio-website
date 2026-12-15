@@ -11,7 +11,7 @@ const _geist = Geist({ subsets: ['latin'] })
 const _geistMono = Geist_Mono({ subsets: ['latin'] })
 
 const title = 'Muhammad Danish Shafique | Freelance Next.js & AI Automation Developer'
-const description = 'Freelance full-stack developer in Islamabad building web apps, Stripe platforms, AI chatbots and n8n automations for UK and international businesses. 20+ projects, 5.0 on Fiverr.'
+const description = 'Freelance full-stack developer in Islamabad building web apps, Stripe platforms, AI chatbots and workflow automations for UK and international businesses. 20+ projects, 5.0 on Fiverr.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   creator: PERSON.name,
   openGraph: {
     type: 'website', url: SITE_URL, siteName: PERSON.name, title,
-    description: 'Web apps, Stripe platforms, AI chatbots and n8n automations for UK and international businesses.',
+    description: 'Web apps, Stripe platforms, AI chatbots and workflow automations for UK and international businesses.',
     locale: 'en_GB',
   },
   twitter: { card: 'summary_large_image', title, description },

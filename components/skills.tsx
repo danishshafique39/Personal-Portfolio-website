@@ -7,7 +7,7 @@ const skillCategories = [
   { title: "Frontend", skills: ["Next.js", "React", "TypeScript", "Tailwind CSS"] },
   { title: "Backend", skills: ["Node.js", "Express", "PostgreSQL", "Prisma", "MongoDB", "REST APIs"] },
   { title: "Payments and integrations", skills: ["Stripe", "Firebase"] },
-  { title: "AI and automation", skills: ["AI agents", "Chatbots", "n8n", "Python", "TensorFlow"] },
+  { title: "AI and automation", skills: ["AI agents", "Chatbots", "Workflow automation", "Python", "TensorFlow"] },
   { title: "Mobile", skills: ["React Native", "Kotlin"] },
   { title: "Tools", skills: ["Git", "Docker", "Vercel", "Railway"] },
 ]

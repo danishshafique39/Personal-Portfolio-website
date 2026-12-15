@@ -7,7 +7,7 @@ import Link from "next/link"
 import Image from "next/image"
 import MagneticButton from "@/components/magnetic-button"
 
-const services = ["Next.js web apps", "Stripe platforms", "AI chatbots", "n8n automations"]
+const services = ["Next.js web apps", "Stripe platforms", "AI chatbots", "AI automation"]
 
 export default function Hero() {
   const [serviceIndex, setServiceIndex] = useState(0)
