@@ -6,12 +6,10 @@ import Experience from "@/components/experience"
 import Testimonials from "@/components/testimonials"
 import Contact from "@/components/contact"
 import Footer from "@/components/footer"
-import ParticlesBackground from "@/components/particles"
 
 export default function Home() {
   return (
-    <main className="min-h-screen relative">
-      <ParticlesBackground />
+    <main className="min-h-screen">
       <Hero />
       <About />
       <Projects />
