@@ -41,7 +41,7 @@ export default async function ServicePage({ params }: Props) {
       {
         "@type": "Service", "@id": `${pageUrl}#service`, name: service.name, serviceType: service.name, description: service.description, url: pageUrl,
         provider: { "@id": personId },
-        areaServed: ["United Kingdom", "United States", "United Arab Emirates", "Saudi Arabia", "Pakistan"],
+        areaServed: ["Worldwide", "United Kingdom", "United States", "Australia", "United Arab Emirates", "Saudi Arabia", "Qatar"],
         hasOfferCatalog: { "@type": "OfferCatalog", name: service.name, itemListElement: service.includes.map((item) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: item } })) },
       },
       { "@type": "FAQPage", mainEntity: service.faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },

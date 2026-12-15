@@ -41,7 +41,7 @@ export default function Hero() {
             <motion.p key={serviceIndex} initial={{ y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -12, opacity: 0 }} transition={{ duration: 0.35 }} className="text-lg sm:text-2xl font-bold bg-gradient-to-r from-slate-200 to-slate-400 bg-clip-text text-transparent tracking-wide">{services[serviceIndex]}</motion.p>
           </AnimatePresence>
         </div>
-        <p className="text-sm sm:text-base md:text-lg text-slate-400 max-w-xl mx-auto leading-relaxed">I build web apps and AI automations for small businesses in the UK and beyond. 20+ projects delivered since 2023, 5.0 on Fiverr.</p>
+        <p className="text-sm sm:text-base md:text-lg text-slate-400 max-w-xl mx-auto leading-relaxed">I build web apps and AI automations for businesses worldwide, including the UK, US, Australia and the Gulf. 20+ projects delivered since 2023, 5.0 on Fiverr.</p>
         <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center pt-4 w-full px-4 sm:px-0">
           <MagneticButton><Button asChild size="lg" className="relative overflow-hidden group bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white font-semibold shadow-lg shadow-emerald-500/20 hover:scale-105 transition-all duration-300 w-full h-12 px-8"><Link href="#work">See client work</Link></Button></MagneticButton>
           <MagneticButton><Button asChild variant="outline" size="lg" className="border-slate-800 text-slate-300 hover:text-white bg-slate-900/40 hover:bg-slate-900/80 backdrop-blur-sm transition-all duration-300 w-full h-12 px-8"><Link href="#contact">Start a project</Link></Button></MagneticButton>

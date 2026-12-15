@@ -21,7 +21,7 @@ export const personSchema = {
     caption: "Muhammad Danish Shafique, freelance full-stack developer",
   },
   jobTitle: PERSON.jobTitle,
-  description: "Muhammad Danish Shafique (Danish Shafique) is a freelance full-stack developer based in Islamabad, Pakistan. He builds Next.js web apps, AI chatbots, Stripe payment systems and business websites for clients in the UK and other countries.",
+  description: "Muhammad Danish Shafique (Danish Shafique) is a freelance full-stack developer based in Islamabad, Pakistan. He builds Next.js web apps, AI chatbots, Stripe payment systems and business websites for businesses worldwide, including the UK, US, Australia and the Gulf.",
   email: `mailto:${PERSON.email}`,
   address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
   nationality: { "@type": "Country", name: "Pakistan" },
