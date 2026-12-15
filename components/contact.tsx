@@ -8,6 +8,7 @@ import { Mail, Phone, MapPin, Linkedin, Send } from "lucide-react"
 import { useToast } from "@/hooks/use-toast"
 import { Reveal, RevealItem } from "@/components/reveal"
 import MagneticButton from "@/components/magnetic-button"
+import { PERSON } from "@/lib/site"
 
 export default function Contact() {
   const { toast } = useToast()
@@ -79,13 +80,13 @@ export default function Contact() {
         <Reveal className="text-center mb-12 md:mb-16">
           <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-500 border border-emerald-500/20 px-3.5 py-1.5 rounded-full text-xs font-semibold mb-4 shadow-sm">
             <Mail className="h-4 w-4" />
-            Contact Me
+            Contact
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4 bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent">
-            Get In Touch
+            Have a project in mind?
           </h2>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            Do you want to connect to discuss potential opportunities or collaborations? Feel free to reach out!
+            Tell me what you need and I&apos;ll reply within a day with questions or a rough quote.
           </p>
         </Reveal>
 
@@ -102,8 +103,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-slate-900 dark:text-white mb-0.5">Email</h3>
-                    <a href="mailto:danishshafique39@gmail.com" className="text-slate-600 dark:text-slate-400 text-sm hover:text-emerald-500 dark:hover:text-emerald-400 transition-colors">
-                      danishshafique39@gmail.com
+                    <a href={`mailto:${PERSON.email}`} className="text-slate-600 dark:text-slate-400 text-sm hover:text-emerald-500 dark:hover:text-emerald-400 transition-colors">
+                      {PERSON.email}
                     </a>
                   </div>
                 </div>
@@ -114,8 +115,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-slate-900 dark:text-white mb-0.5">Phone</h3>
-                    <a href="tel:+923267455033" className="text-slate-600 dark:text-slate-400 text-sm hover:text-emerald-500 dark:hover:text-emerald-400 transition-colors">
-                      (+92) 326 7455033
+                    <a href={`tel:${PERSON.phone}`} className="text-slate-600 dark:text-slate-400 text-sm hover:text-emerald-500 dark:hover:text-emerald-400 transition-colors">
+                      {PERSON.phoneDisplay}
                     </a>
                   </div>
                 </div>
@@ -137,13 +138,23 @@ export default function Contact() {
                   <div>
                     <h3 className="text-base font-bold text-slate-900 dark:text-white mb-0.5">LinkedIn</h3>
                     <a 
-                      href="https://www.linkedin.com/in/muhammad-danish-shafique" 
+                      href={PERSON.linkedin}
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-slate-600 dark:text-slate-400 text-sm hover:text-emerald-500 dark:hover:text-emerald-400 hover:underline transition-colors"
                     >
                       Muhammad Danish Shafique
                     </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4 group">
+                  <div className="bg-emerald-500/10 text-emerald-500 border border-emerald-500/20 p-3.5 rounded-xl">
+                    <span aria-hidden="true" className="text-lg font-bold">F</span>
+                  </div>
+                  <div>
+                    <h3 className="text-base font-bold text-slate-900 dark:text-white mb-0.5">Fiverr</h3>
+                    <a href={PERSON.fiverr} target="_blank" rel="noopener" className="text-slate-600 dark:text-slate-400 text-sm hover:text-emerald-500 transition-colors">View my profile</a>
                   </div>
                 </div>
               </div>
@@ -165,6 +176,7 @@ export default function Contact() {
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="space-y-1.5">
                   <Input
+                    aria-label="Your name"
                     placeholder="Your Name"
                     name="name"
                     value={formData.name}
@@ -177,6 +189,7 @@ export default function Contact() {
                 <div className="space-y-1.5">
                   <Input
                     type="email"
+                    aria-label="Your email"
                     placeholder="Your Email"
                     name="email"
                     value={formData.email}
@@ -190,6 +203,7 @@ export default function Contact() {
               
               <div className="space-y-1.5">
                 <Input
+                  aria-label="Subject"
                   placeholder="Subject"
                   name="subject"
                   value={formData.subject}
@@ -204,6 +218,7 @@ export default function Contact() {
                 <Textarea
                   placeholder="Your message"
                   className={`${inputClasses} min-h-[140px]`}
+                  aria-label="Your message"
                   name="message"
                   value={formData.message}
                   onChange={handleChange}

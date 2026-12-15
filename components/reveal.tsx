@@ -33,7 +33,7 @@ export function Reveal({
       transition: {
         duration: shouldReduceMotion ? 0.1 : duration,
         delay,
-        ease: [0.21, 0.47, 0.32, 0.98], // Custom smooth cubic-bezier
+        ease: [0.21, 0.47, 0.32, 0.98] as const, // Custom smooth cubic-bezier
         staggerChildren: stagger,
       },
     },
@@ -73,7 +73,7 @@ export function RevealItem({
       y: 0,
       transition: {
         duration: 0.5,
-        ease: [0.21, 0.47, 0.32, 0.98],
+        ease: [0.21, 0.47, 0.32, 0.98] as const,
       },
     },
   }
