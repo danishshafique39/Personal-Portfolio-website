@@ -1,0 +1,9 @@
+import Image from "next/image"
+import Link from "next/link"
+import { ArrowUpRight } from "lucide-react"
+import { Reveal, RevealItem } from "@/components/reveal"
+import { caseStudies } from "@/lib/case-studies"
+
+export default function ClientWork() {
+  return <section id="work" className="py-16 sm:py-20 md:py-24 bg-transparent border-t border-slate-200/30 dark:border-slate-800/30"><div className="container px-4 sm:px-6 lg:px-8 mx-auto"><Reveal className="text-center mb-12 md:mb-16"><p className="text-sm font-semibold text-emerald-500 mb-3">Selected client projects</p><h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent">Client work</h2></Reveal><Reveal stagger={0.08} className="grid gap-6 md:grid-cols-2">{caseStudies.map((study) => <RevealItem key={study.slug} className="h-full"><article className="group h-full overflow-hidden rounded-xl border border-slate-200/50 dark:border-slate-800/40 bg-white/60 dark:bg-slate-900/60 backdrop-blur-md"><Link href={`/work/${study.slug}`} className="block focus-visible:outline-emerald-500"><div className="relative aspect-video overflow-hidden"><Image src={study.image} alt={`${study.name} website screenshot`} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-105" /></div><div className="p-6"><div className="flex items-start justify-between gap-4"><h3 className="text-xl font-bold text-slate-900 dark:text-white">{study.name}</h3><ArrowUpRight aria-hidden="true" className="h-5 w-5 shrink-0 text-emerald-500" /></div><p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">{study.summary}</p><span className="mt-4 inline-block text-sm font-semibold text-emerald-500">Read the project story</span></div></Link></article></RevealItem>)}</Reveal></div></section>
+}
