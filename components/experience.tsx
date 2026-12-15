@@ -7,7 +7,7 @@ import { Reveal } from "@/components/reveal"
 
 const timelineItems = [
   { type: "work", title: "Android Developer Intern", subtitle: "Quix Technologies Pvt Ltd", period: "August 2025 – September 2025", description: "Completed a seven-week on-site internship building Android app features with Kotlin and Firebase, and worked with a development team.", highlights: ["Kotlin", "Android Studio", "Firebase"] },
-  { type: "work", title: "Freelance Full-Stack Developer", subtitle: "Self-employed · Fiverr Level 2", period: "April 2023 – Present", description: "20+ projects for clients in the UK, Gulf and Pakistan, including Pluggz, Blackstone UK Properties, Grace & Goodwill and HealOra. Web apps, Stripe platforms, AI chatbots and workflow automations.", highlights: ["20+ projects", "Web apps", "AI automation"] },
+  { type: "work", title: "Freelance Full-Stack Developer", subtitle: "Self-employed · Fiverr and direct clients", period: "April 2023 – Present", description: "20+ projects for clients in the UK, Gulf and Pakistan, including Pluggz, Blackstone UK Properties, Grace & Goodwill and HealOra. Web apps, Stripe platforms, AI chatbots and workflow automations.", highlights: ["20+ projects", "Web apps", "AI automation"] },
   { type: "education", title: "BS Computer Science, Capital University of Science & Technology (CUST)", subtitle: "Islamabad, Pakistan", period: "September 2022 – July 2026", description: "CGPA 3.72 / 4.00, Dean's Honor Roll.", highlights: ["Computer Science", "Dean's Honor Roll"] },
 ]
 

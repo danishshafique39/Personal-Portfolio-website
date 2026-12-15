@@ -9,7 +9,7 @@ const skillCategories = [
   { title: "Payments and integrations", skills: ["Stripe", "Firebase"] },
   { title: "AI and automation", skills: ["AI agents", "Chatbots", "Workflow automation", "Python", "TensorFlow"] },
   { title: "Mobile", skills: ["React Native", "Kotlin"] },
-  { title: "Tools", skills: ["Git", "Docker", "Vercel", "Railway"] },
+  { title: "Tools", skills: ["Git", "Docker", "GitHub"] },
 ]
 
 export default function Skills() {
