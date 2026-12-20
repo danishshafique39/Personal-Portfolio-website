@@ -35,7 +35,8 @@ export default function Hero() {
           </div>
         </div>
         <p className="text-xs sm:text-sm font-semibold tracking-wide text-emerald-400">Freelance full-stack developer · Islamabad · working in your time zone</p>
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.1] max-w-3xl text-balance">Muhammad Danish Shafique</h1>
+        <p className="text-2xl sm:text-3xl font-bold tracking-tight text-white">Muhammad Danish Shafique</p>
+        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.1] max-w-3xl text-balance">Freelance Next.js developer for UK businesses</h1>
         <div className="min-h-10 flex items-center justify-center" aria-live="polite">
           <AnimatePresence mode="wait">
             <motion.p key={serviceIndex} initial={{ y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -12, opacity: 0 }} transition={{ duration: 0.35 }} className="text-lg sm:text-2xl font-bold bg-gradient-to-r from-slate-200 to-slate-400 bg-clip-text text-transparent tracking-wide">{services[serviceIndex]}</motion.p>
